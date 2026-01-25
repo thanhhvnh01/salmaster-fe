@@ -9,7 +9,7 @@ function middleware(request: NextRequest) {
     // Check logic (ví dụ có cookie session không)
     const hasToken = request.cookies.has('session');
 
-    url.pathname = hasToken ? '/dashboard' : '/login';
+    url.pathname = hasToken ? '/dashboard' : '/dashboard';
     
     return NextResponse.redirect(url);
   }
